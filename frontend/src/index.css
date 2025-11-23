@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-notion-bg text-notion-text font-sans antialiased selection:bg-notion-purple/30;
+}
+
+.text-magic {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-notion-purple to-notion-blue;
+}

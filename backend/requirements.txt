@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+scapy
+requests
+python-multipart
+pydantic
+psutil
